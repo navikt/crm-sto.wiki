@@ -1,4 +1,4 @@
-Både STO og BTO har egne "nyheter" som informerer brukeren om viktig informasjon eller ofte stilte spørsmål. De vises som trekkspills menyer som er basert på [Accordian komponenten til Aksel](https://aksel.nav.no/komponenter/core/accordion). Insert bilde av News her I guess?
+Både STO og BTO har egne "nyheter" som informerer brukeren om viktig informasjon eller ofte stilte spørsmål. De vises som trekkspills menyer som er basert på [Accordian komponenten til Aksel](https://aksel.nav.no/komponenter/core/accordion).
 
 
 De lagres som Custom Metadata, enten [STO_News__mdt](https://navdialog--sit2.sandbox.lightning.force.com/lightning/setup/CustomMetadata/page?address=%2Fm0b%3Fsetupid%3DCustomMetadata)eller [BTO_News__mdt](https://navdialog--sit2.sandbox.lightning.force.com/lightning/setup/CustomMetadata/page?address=%2Fm0i%3Fsetupid%3DCustomMetadata), og består av en hovedtekst/body, en tittel/header og en kategori som matcher opp med den andre custom metadata vi har [STO_Category__mdt](https://navdialog--sit2.sandbox.lightning.force.com/lightning/setup/CustomMetadata/page?address=%2Fm0X%3Fsetupid%3DCustomMetadata).
